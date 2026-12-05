@@ -49,7 +49,7 @@ Satellite, aerial, multispectral, and other remotely sensed imagery resources.
 
 | Resource | Description | Coverage | Resolution | Access |
 |---|---|---|---|---|
-| [NAIP Imagery](https://nrcs.app.box.com/v/naip/folder/17936490251) | USDA National  Imagery Program aerial imagery for the United States. | United States | Varies by year and location; commonly sub-meter to 1 m | Open |
+| [NAIP Imagery](https://nrcs.app.box.com/v/naip/folder/17936490251) | USDA National Agriculture Imagery Program (NAIP) aerial imagery for the United States. | United States | Varies by year and location; commonly sub-meter to 1 m | Open |
 | [WorldView-3](https://earth.esa.int/eogateway/missions/worldview-3#data-section) | Very-high-resolution commercial satellite imagery with panchromatic and multispectral capabilities. | Global | Up to approximately 0.31 m panchromatic | Commercial / limited research access |
 | [NASA Earthdata Search – WorldView-3](https://search.earthdata.nasa.gov/search?as%5Bplatforms%5D%5B0%5D=Space-based%20Platforms%3AEarth%20Observation%20Satellites%3AWorldview%3AWORLDVIEW-3&fpb0=Space-based%20Platforms&fpc0=Earth%20Observation%20Satellites&fpsc0=Worldview&fps0=WORLDVIEW-3) | NASA Earthdata interface for discovering available WorldView-3-related datasets and collections. | Global | Varies by product | Depends on dataset |
 | [Google Satellite Embedding](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL) | Annual geospatial embedding dataset derived from Earth observation imagery for downstream mapping and analysis tasks. | Global | Varies by product | Available through Google Earth Engine |
@@ -63,6 +63,7 @@ Satellite, aerial, multispectral, and other remotely sensed imagery resources.
 | [MODIS MCD43A3](https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD43A3) | Terra / Aqua MODIS | Surface albedo | 500 m | 2000–ongoing | Global land | Open |
 | [MODIS MOD11A1](https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1) | Terra MODIS | Land surface temperature | 1 km | 2000–ongoing | Global land | Open |
 | [MODIS MOD15A2H](https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD15A2H) | Terra MODIS | Leaf area index / FPAR | 500 m | 2000–ongoing | Global land | Open |
+| [NAIP ArcGIS REST Services](https://imagery.geoplatform.gov/iipp/rest/services/NAIP) | ArcGIS REST service directory providing access to National Agriculture Imagery Program imagery services for programmatic GIS and web-mapping workflows. | United States | NAIP aerial imagery services | Open service |
 
 ---
 
@@ -297,3 +298,4 @@ Benchmark datasets for GeoAI, remote sensing, object detection, semantic segment
 | [SelvaBox](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1c3e0cb1dd13ab2497a8ebd5129ad166-Abstract-Conference.html) | Tree crown detection | High-resolution imagery | Tropical forests | Research |
 | [BioMassters](https://nascetti-a.github.io/BioMasster/) | Forest biomass estimation | Multimodal satellite time series | Forest ecosystems | Open / research |
 | [NeonTreeEvaluation Benchmark](https://zenodo.org/records/5914554) | Benchmark dataset for evaluating individual tree detection methods using high-resolution remote sensing data. | Tree detection / crown delineation | NEON sites / forest environments | Open / research |
+| [FarmSeg-VL](https://zenodo.org/records/15860191) | Farmland segmentation / vision-language benchmark with high-resolution remote-sensing imagery, segmentation masks, and detailed farmland text descriptions across multiple regions and seasons. | Image-text segmentation benchmark | Agricultural regions / remote sensing | Open / research |
